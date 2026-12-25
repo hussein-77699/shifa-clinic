@@ -1,0 +1,5 @@
+# منع تنفيذ أي سكربت داخل مجلد الرفع
+<FilesMatch "\.(php|phtml|php\d|cgi|pl|asp|aspx|shtml)$">
+  Require all denied
+</FilesMatch>
+Options -ExecCGI
